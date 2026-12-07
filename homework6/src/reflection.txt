@@ -1,0 +1,21 @@
+# React Shopping Cart – Reflection Questions
+
+**1. What is the purpose of routing in React applications?**
+
+Routing allows users to navigate between different pages of an application without reloading the entire website. In my project, I used React Router to create Home, Products, Cart, and 404 pages.
+
+**2. Why should cart state be stored in the top-level component?**
+
+Cart state should be stored in the top-level component so that different components can access and update the same cart data. In my project, I stored the cart state in `App.js` and passed it to the Navbar, Products, and Cart components through props.
+
+**3. How did you prevent duplicate cart items?**
+
+I used the JavaScript `some()` method to check whether a product's ID already exists in the cart before adding it. If the product is already there, it will not be added again.
+
+**4. What role did AI tools play in your development process?**
+
+I used AI tools to help me understand React concepts, organize my components, troubleshoot errors, and improve my CSS styling. AI also helped me understand how routing and cart functionality work. I reviewed and tested the code to make sure the application worked correctly.
+
+**5. What improvements would you add to this application?**
+
+I would add a search bar, product categories, quantity controls, and a checkout page. I would also use local storage so that cart items remain saved when the user refreshes the page.
